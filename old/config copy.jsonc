@@ -1,0 +1,130 @@
+{
+    // fastfetch 配置文件 - Debian 盲文标志自定义
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    
+    "logo": {
+        // 使用自定义文本文件作为标志
+        "source": "~/.config/fastfetch/ascii.txt",
+        "type": "file",
+        // 设置标志宽度以确保正确显示
+        "width": 60,
+        // 保持原始标志的纵横比
+        "preserveAspectRatio": true,
+        // 在标志和信息之间添加一些填充
+        "padding": {
+            "top": 3,
+            "left": 1
+        }
+    },
+    
+    "display": {
+        // 设置显示选项
+        "separator": "  ",
+        "key": {
+            "width": 10
+        }
+    },
+    
+    // 自定义要显示的模块
+    "modules": [
+        {
+            "type": "title",
+            "key": " ",
+            "keyColor": "green"
+        },
+        {
+            "type": "separator",
+            "string": "─────────────────────────"
+        },
+        {
+            "type": "os",
+            "key": "OS",
+            "keyColor": "green"
+        },
+        {
+            "type": "kernel",
+            "key": "Kernel", 
+            "keyColor": "green"
+        },
+        {
+            "type": "uptime",
+            "key": "Uptime",
+            "keyColor": "green"
+        },
+        {
+            "type": "packages",
+            "key": "Packages",
+            "keyColor": "green"
+        },
+        {
+            "type": "shell",
+            "key": "Shell",
+            "keyColor": "green"
+        },
+        {
+            "type": "terminal",
+            "key": "Terminal",
+            "keyColor": "green"
+        },
+        {
+            "type": "de",
+            "key": "DE",
+            "keyColor": "green"
+        },
+        {
+            "type": "wm",
+            "key": "WM",
+            "keyColor": "green"
+        },
+        {
+            "type": "wmtheme",
+            "key": "Theme",
+            "keyColor": "green"
+        },
+        {
+            "type": "icons",
+            "key": "Icons",
+            "keyColor": "green"
+        },
+        {
+            "type": "cursor",
+            "key": "Cursor",
+            "keyColor": "green"
+        },
+        {
+            "type": "locale",
+            "key": "Locale",
+            "keyColor": "green"
+        },
+        {
+            "type": "colors",
+            "key": "Colors",
+            "symbol": "circle"
+        },
+        {
+            "type": "battery",
+            "key": "Battery",
+            "keyColor": "green"
+        },
+        {
+            "type": "memory",
+            "key": "Memory",
+            "keyColor": "green"
+        },
+        {
+            "type": "disk",
+            "key": "Disk",
+            "keyColor": "green"
+        },
+        {
+            "type": "cpu",
+            "key": "CPU",
+            "keyColor": "green"
+        },
+        {
+            "type": "gpu",
+            "key": "GPU",
+            "keyColor": "green"
+        }
+    ]
+}
